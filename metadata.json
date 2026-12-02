@@ -1,0 +1,6 @@
+{
+  "name": "Zura Email QA",
+  "description": "Email security and campaign QA platform integrating SpamAssassin diagnostics, Spamhaus DBL/ZEN/DQS threat intelligence, receipt authentication provenance, domain inventory, revision comparison, and gated approvals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
